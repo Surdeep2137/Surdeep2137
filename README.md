@@ -1,6 +1,6 @@
 # Hi, I'm Surdeep! 👋
 
-🎓 B.E. Computer Science Engineering Student
+🎓 B.E. Computer Science Engineering Student | Batch 2024–2028
 
 🤖 AI Enthusiast | 💻 Aspiring Software Developer
 
