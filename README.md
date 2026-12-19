@@ -35,8 +35,15 @@ I enjoy building projects, exploring Artificial Intelligence, and learning new t
 - **Smart Buddy** – An AI-powered personal assistant (in development).
 - **DESERT DRIVE** – An open-world racing game (planned).
 
-### 🎯 My Goal
-To become a skilled software developer and build innovative applications using AI and modern technologies.
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Surdeep2137&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Surdeep2137&layout=compact&theme=tokyonight)
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Surdeep2137&theme=tokyonight)
 
 ---
 ⭐ Thanks for visiting my profile!
